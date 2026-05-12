@@ -2,27 +2,27 @@ import random as ran
 
 def play_in_random():
     number_random = ran.randint(0, 9)
-    tries = int(input('Сколько ты хочешь попыток?: '))
+    tries = int(input('How many tries do you want?: '))
     print(' ')
     try_numbers = 0
 
     for i in range(tries):
-        number_player = int(input('Введите число от 0 до 9: '))
+        number_player = int(input('Enter a number from 0 to 9: '))
 
         print(' ')
 
         if number_random == number_player:
-            print('Молодец, ты угадал!')
+            print('Well done, you guessed it!')
             break
 
         elif number_random != number_player:
             try_numbers += 1
             
             if try_numbers == tries:
-                print('Ты не угадал!', ' ', 'Попытки закончились!', sep = '\n')
+                print('You guessed wrong!', ' ', 'The attempts are over!', sep = '\n')
                 break
             else:
-                print('Ты не угадал, попробуй ещё раз!', ' ', sep = '\n')
+                print('You guessed wrong, try again!', ' ', sep = '\n')
 
 def casino():
     first_slot = ran.randint(1, 3)
@@ -34,49 +34,49 @@ def casino():
     print(' ')
 
     if first_slot == second_slot == third_slot:
-        print('Джекпот!')
+        print('Jackpot!')
     else:
-        print('Тебе не повезло!')
+        print('You\'re out of luck!')
 
 def kmb():
     machine_chose = ran.randint(1, 3)
-    print('Выберите одно из трёх: ', 
-          '1. Камень', 
-          '2. Ножницы', 
-          '3. Бумага', 
+    print('Choose one of three: ', 
+          '1. Stone', 
+          '2. Scissors', 
+          '3. Paper', 
           ' ', sep = '\n' 
           )
-    your_chose = int(input('Введите выбранный номер: '))
+    your_chose = int(input('Enter the selected number: '))
 
     print(' ')
     
     if machine_chose == your_chose:
-        print('Ничья!')
+        print('Draw!')
 
     if machine_chose == 1 and your_chose == 2:
-        print('Ты проиграл!')
+        print('You lost!')
     elif machine_chose == 2 and your_chose == 3:
-        print('Ты проиграл!')
+        print('You lost!')
     elif machine_chose == 3 and your_chose == 1:
-        print('Ты проиграл!')
+        print('You lost!')
 
     if machine_chose == 2 and your_chose == 1:
-        print('Ты выиграл!')
+        print('You won!')
     elif machine_chose == 3 and your_chose == 2:
-        print('Ты выиграл!')
+        print('You won!')
     elif machine_chose == 1 and your_chose == 3:
-        print('Ты выиграл!')
+        print('You won!')
     
 
 print(' ', 
-    'Список доступных игр: ', 
-      '1. Угадай число', 
-      '2. Казино', 
-      '3. Камень, ножницы, бумага', 
+    'List of available games: ', 
+      '1. Guess the number', 
+      '2. Casino', 
+      '3. Rock, paper, scissors', 
       ' ', sep = '\n'
       )
 
-play_number = int(input('Введите номер игры: '))
+play_number = int(input('Enter game number: '))
 
 print(' ')
 
