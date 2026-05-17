@@ -77,7 +77,17 @@ def kmb():
         print('You won!')
     elif machine_chose == 1 and your_chose == 3:
         print('You won!')
-    
+
+    print(' ')
+
+    choice = input('Do you want to play again?: ')
+
+    print(' ')
+
+    if choice == 'yes':
+        kmb()
+    else:
+        print('Okay, the game is over.')
 
 print(' ', 
     'List of available games: ', 
