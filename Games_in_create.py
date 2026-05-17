@@ -89,21 +89,35 @@ def kmb():
     else:
         print('Okay, the game is over.')
 
-print(' ', 
-    'List of available games: ', 
-      '1. Guess the number', 
-      '2. Casino', 
-      '3. Rock, paper, scissors', 
-      ' ', sep = '\n'
-      )
+def base():
+    print(' ', 
+        'List of available games: ', 
+        '1. Guess the number', 
+        '2. Casino', 
+        '3. Rock, paper, scissors', 
+        ' ', sep = '\n'
+        )
 
-play_number = int(input('Enter game number: '))
+    play_number = int(input('Enter game number: '))
 
-print(' ')
+    print(' ')
 
-if play_number == 1:
-    print(play_in_random())
-elif play_number == 2:
-    print(casino())
-elif play_number == 3:
-    print(kmb())
+    if play_number == 1:
+        print(play_in_random())
+    elif play_number == 2:
+        print(casino())
+    elif play_number == 3:
+        print(kmb())
+
+    print(' ')
+
+    restart_prog = input('Do you want to restart the program?: ')
+
+    print(' ')
+
+    if restart_prog == 'yes':
+        base()
+    else:
+        print('Okay, all the best!')
+    
+print(base())
