@@ -38,6 +38,17 @@ def casino():
     else:
         print('You\'re out of luck!')
 
+    print(' ')
+
+    choice = input('Do you want to play again?: ')
+
+    print(' ')
+
+    if choice == 'yes':
+        casino()
+    else:
+        print('Okay, the game is over.')
+
 def kmb():
     machine_chose = ran.randint(1, 3)
     print('Choose one of three: ', 
