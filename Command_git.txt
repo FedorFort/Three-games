@@ -1,0 +1,14 @@
+* git init to create a new repository on our local machine.
+* git remote to connect our local repository to GitHub.
+* git branch to rename our branch.
+* git add and git commit for staging and committing our changes.
+* git status to check the status of our files.
+* git push to upload our code to GitHub.
+
+git init
+git remote add origin <repository_url>
+git branch -M main
+git add .
+git commit -m 'Your commit message here!'
+git status
+git push -u origin main
